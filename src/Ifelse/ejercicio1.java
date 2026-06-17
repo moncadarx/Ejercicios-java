@@ -10,12 +10,12 @@ public class ejercicio1 {
       this.piso=dato_piso;
     }
 
-    public int getPisoair() {
+    public int getPiso() {
         return piso;
     }
 
-    public void setPisoair(int pisoair) {
-        this.piso= pisoair;
+    public void setPiso(int piso) {
+        this.piso= piso;
     }
     
     public void verificar_piso(){
